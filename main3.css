@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap'); 
+body{
+    font-family: 'Zen Dots', cursive;
+    background-color:#141414;
+    padding:0;
+    margin:0;
+    color:#fff;
+    background-image: url("images/bgr_sub_sp.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/*barre de navigation*/
+nav{  
+  display: flex;
+  flex-wrap: wrap;
+   justify-content: space-between;
+    top: 0;
+    background-image: url(images/universjjkbanniere-1.jpg);
+        background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 10px; 0px;       
+}
+
+nav .onglets{
+   display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+nav .onglets a{
+    margin-right: 20px;
+    cursor: pointer;
+    width: auto;
+    height: auto;
+    font-weight: bold;
+    color: red;
+    transition: .4s linear;
+}
+
+nav .onglets a:hover{
+    color: white;  
+}
+
+
+/*Fin de la barre de navigation*/
+
+/*Partie Header*/
+ h1{
+    text-align-last: inherit;
+    font-size: 20px;
+    padding: 30px;
+}
+
+/*Fin de la Partie Header*/
+
+
+/* Section principale */
+.main{
+    margin: 20px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+    padding: 
+}
+
+/*Toute les cartes*/
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.cards .card{
+    margin-right:10px;
+    margin-left: 10px;
+    margin-top: 15px;
+    margin-bottom: 15px; 
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.cards .card img ::before{
+    width: 330px;
+    object-fit: cover;
+}
+
+.cards .card .card-header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.cards .cards .card-body p{
+    margin-top: -10px;
+}
+
+
+/* Fin de toute les cartes*/
+
+
+footer img{
+     background-image: url('images/bannerjjk.jpg') ;
+     background-repeat: no-repeat;
+     height: auto;
+     width: 100%;
+     margin: auto;
+     margin-top: 80px;
+     bottom: 0;
+     background-position: center;
+     left: 0;
+     right: 0;
+    
+}

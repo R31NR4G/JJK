@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Dots&display=swap'); 
+body{
+    font-family: 'Zen Dots', cursive;
+    background-color:#2B2B2B;
+    padding:0;
+    margin:0;
+    color:#fff;      
+}
+
+body .page{
+    margin:20px 80px;
+    
+}
+
+/*barre de navigation*/
+nav{  
+    display: flex;
+  flex-wrap: wrap;
+   justify-content: space-between; 
+    position: sticky;
+    top: 0;
+    background: url(images/universjjkbanniere-1.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;  
+    padding: 10px; 0px;
+    margin-bottom: 20px;
+}
+
+nav .onglets{
+   display: flex;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+nav .onglets a{
+    margin-right: 20px;
+    cursor: pointer;
+    width: auto;
+    height: auto;
+    font-weight: bold;
+    color: red;
+    transition: .4s linear;
+}
+
+nav .onglets a:hover{
+    color: white;  
+}
+
+
+
+
+
+nav .buttons button{
+    padding: 13px; 20px;
+    color: #fff;
+    border: none;
+    background-color: darkblue;
+    font-size: 15px;
+    cursor: pointer;
+    outline: none;
+    border-radius: 8px;
+}
+/*Fin de la barre de navigation*/
+
+/*Partie Header*/
+header{
+    margin-top: 10px;
+    background-image: url(images/mv_re.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+   
+}
+
+
+
+header h1{
+    text-align-last: inherit;
+    font-size: 15px;
+    padding: 420px;   
+      
+}
+.h1{
+    margin-bottom: -200px;
+}
+/*Fin de la Partie Header*/
+
+/* pied de page*/
+footer{
+    background-image: url(images/foot_bg.webp);
+    padding: 25px; 100px;
+}
+
+.sites{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    cursor: pointer;
+    margin-top: 10px;
+    <img src="images/bnr_stage.jpg"align="center">
+}
+/* pied de page*/
